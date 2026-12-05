@@ -1,15 +1,7 @@
-@font-face{font-family:YekanBakh;font-weight:100;font-display:swap;src:url(fonts/YekanBakhFaNum-Thin.woff) format("woff")}
-@font-face{font-family:YekanBakh;font-weight:300;font-display:swap;src:url(fonts/YekanBakhFaNum-Light.woff) format("woff")}
-@font-face{font-family:YekanBakh;font-weight:400;font-display:swap;src:url(fonts/YekanBakhFaNum-Regular.woff) format("woff")}
-@font-face{font-family:YekanBakh;font-weight:600;font-display:swap;src:url(fonts/YekanBakhFaNum-SemiBold.woff) format("woff")}
-@font-face{font-family:YekanBakh;font-weight:700;font-display:swap;src:url(fonts/YekanBakhFaNum-Bold.woff) format("woff")}
-@font-face{font-family:YekanBakh;font-weight:800;font-display:swap;src:url(fonts/YekanBakhFaNum-ExtraBold.woff) format("woff")}
-@font-face{font-family:YekanBakh;font-weight:900;font-display:swap;src:url(fonts/YekanBakhFaNum-Black.woff) format("woff")}
-@font-face{font-family:YekanBakh;font-weight:950;font-display:swap;src:url(fonts/YekanBakhFaNum-ExtraBlack.woff) format("woff")}
-
+@font-face{font-family:Arad;font-weight:100 1000;font-display:swap;src:url(fonts/AradFDVF.woff2) format("woff2")}
 :root{--bg:#f1f5f4;--card:#fff;--ink:#12262b;--muted:#6b7f84;--line:#e1e9e8;--brand:#0d7a6b;--brand-soft:#e2f3ef;--neg:#d1432e;--neg-soft:#fdecea;--r:16px}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;background:var(--bg);color:var(--ink);font-family:YekanBakh,Tahoma,sans-serif;font-size:15px;line-height:1.7;-webkit-text-size-adjust:100%}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Arad,Tahoma,sans-serif;font-size:15px;line-height:1.7;-webkit-text-size-adjust:100%}
 body{min-height:100vh}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer;border:0;background:none;padding:0}
